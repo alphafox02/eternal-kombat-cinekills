@@ -5,10 +5,10 @@ non-commercial fan project built on the Sega CD game *Eternal Champions: Challen
 In that game each fighter has a Cinekill, a short full-motion-video finisher. These are new versions of
 those movies.
 
-- **Pictures only, no sound.** Each file is a Sega CD movie file in the game's own format, with its sound
-  left blank. Eternal Kombat's build writes the movie onto the disc it makes from the player's own copy of
-  the game and copies that copy's original sound into it. No audio, code or art from the game is stored
-  here.
+- **Finished videos, sound left out.** Each file is a complete Sega CD movie in the game's own format,
+  with only its sound track left blank. Eternal Kombat's build writes the movie onto the disc it makes
+  from the player's own copy of the game and copies that copy's original sound into it. No audio, code
+  or art from the game is stored here.
 - **AI-generated.** Every frame was made with AI video and image models, run locally. Each movie follows
   the timing and staging of the original Cinekill so that it fits the game's sound.
 - **Not official.** A fan project, not made, approved, endorsed or sponsored by Sega or by the owners of
